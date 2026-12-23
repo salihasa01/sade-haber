@@ -1,0 +1,16 @@
+{
+  "en_az_kaynak": 4,
+  "kritik_en_az_kaynak": 2,
+  "kritik_kelimeler": [
+    "deprem*", "tsunami*", "savaş ilan*", "savaş başla*", "ateşkes*", "darbe*", "suikast*", "terör saldırısı*", "bombalı*",
+    "patlama*", "nükleer*", "füze saldırısı*", "hava saldırısı*", "seferberlik*", "olağanüstü hal*", "şehit*",
+    "istifa etti", "faiz kararı*", "politika faizi*", "asgari ücret belli*", "yeni asgari ücret*", "salgın*"
+  ],
+  "tek_kaynak_yeter": [],
+  "asla_uyarma": [],
+  "en_eski_saat": 6,
+  "gunluk_en_fazla": 8,
+  "sessiz_baslangic": 23,
+  "sessiz_bitis": 7,
+  "utc_farki": 3
+}
