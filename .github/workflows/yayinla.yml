@@ -1,0 +1,53 @@
+name: Haberleri topla ve yayınla
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: yayinla
+  cancel-in-progress: false
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.dagit.outputs.page_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: sayfa
+        uses: actions/configure-pages@v5
+      - name: Haberleri topla
+        run: python3 toplayici/topla.py site "${{ steps.sayfa.outputs.base_url }}"
+      - name: Android uygulaması (yalnızca ilk seferde ya da android klasörü değişince)
+        continue-on-error: true
+        run: |
+          surum="apk-$(git rev-parse --short=12 HEAD:android)"
+          if ! gh release download "$surum" -p sade-haber.apk -D site; then
+            adres="${{ steps.sayfa.outputs.base_url }}"; adres="${adres/#http:/https:}"
+            bash android/derle.sh "${adres%/}/" site/sade-haber.apk
+            gh release create "$surum" site/sade-haber.apk --title "Android uygulaması" --notes "Telefon ve Android TV için."
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: dagit
+        uses: actions/deploy-pages@v4
+      - name: Zamanlayıcıyı canlı tut (GitHub 60 gün hareketsiz depoda durdurur)
+        if: github.event_name == 'schedule'
+        run: |
+          son=$(git log -1 --format=%ct)
+          if [ $(( $(date +%s) - son )) -gt 3456000 ]; then
+            git config user.name "sade-haber"
+            git config user.email "sade-haber@users.noreply.github.com"
+            git commit --allow-empty -m "Zamanlayıcıyı canlı tut"
+            git push
+          fi
