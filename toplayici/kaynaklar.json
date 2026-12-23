@@ -1,0 +1,39 @@
+{
+  "basliklar": [
+    {"id": "dunya", "ad": "Dünya"},
+    {"id": "turkiye", "ad": "Türkiye"},
+    {"id": "ekonomi", "ad": "Ekonomi"}
+  ],
+  "kaynaklar": [
+    {"ad": "TRT Haber", "url": "https://www.trthaber.com/dunya_articles.rss", "baslik": "dunya"},
+    {"ad": "TRT Haber", "url": "https://www.trthaber.com/gundem_articles.rss", "baslik": "turkiye"},
+    {"ad": "TRT Haber", "url": "https://www.trthaber.com/ekonomi_articles.rss", "baslik": "ekonomi"},
+    {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/rss/default?cat=dunya", "baslik": "dunya"},
+    {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel", "baslik": "turkiye", "karma": true},
+    {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi", "baslik": "ekonomi"},
+    {"ad": "NTV", "url": "https://www.ntv.com.tr/dunya.rss", "baslik": "dunya"},
+    {"ad": "NTV", "url": "https://www.ntv.com.tr/turkiye.rss", "baslik": "turkiye"},
+    {"ad": "Euronews", "url": "https://tr.euronews.com/rss", "baslik": "dunya", "karma": true},
+    {"ad": "BBC Türkçe", "url": "https://feeds.bbci.co.uk/turkce/rss.xml", "baslik": "dunya", "karma": true},
+    {"ad": "DW Türkçe", "url": "https://rss.dw.com/rdf/rss-tur-all", "baslik": "dunya", "karma": true},
+    {"ad": "Bloomberg HT", "url": "https://www.bloomberght.com/rss", "baslik": "ekonomi", "karma": true},
+    {"ad": "Habertürk", "url": "https://www.haberturk.com/rss/ekonomi.xml", "baslik": "ekonomi"}
+  ],
+  "anahtar_kelimeler": {
+    "dunya": ["abd", "trump", "beyaz saray", "pentagon", "rusya*", "putin*", "ukrayna*", "zelenskiy*", "israil*", "gazze*", "filistin*", "netanyahu*", "iran*", "hürmüz*", "suriye*", "lübnan*", "irak*", "yemen*", "husi*", "nato*", "bm", "birleşmiş milletler", "avrupa birliği", "ab", "çin*", "almanya*", "fransa*", "ingiltere*", "japonya*", "sudan*", "afrika*", "küba*", "sırbistan*"],
+    "turkiye": ["erdoğan*", "cumhurbaşkanı", "cumhurbaşkanlığı*", "tbmm*", "meclis*", "chp*", "ak parti*", "mhp*", "dem parti*", "bakan", "bakanlığı*", "içişleri*", "valiliği*", "istanbul*", "ankara*", "izmir*", "resmi gazete*", "yargıtay*", "danıştay*", "anayasa mahkemesi*", "afad*", "msb", "tsk"],
+    "ekonomi": ["ekonomi*", "enflasyon*", "faiz*", "merkez bankası*", "tcmb*", "fed", "borsa*", "bist*", "dolar*", "euro", "altın*", "petrol*", "ihracat*", "ithalat*", "bütçe*", "vergi*", "asgari ücret*", "emekli maaş*", "zam", "büyüme*", "yatırım*", "hisse*", "spk*", "şimşek*", "kredi*", "bitcoin*", "kripto*", "tüik*", "cari açık*", "işsizlik*", "halka arz*"]
+  },
+  "engelli_kelimeler": [
+    "magazin*", "ünlü oyuncu*", "ünlü şarkıcı*", "ünlü sunucu*", "ünlü model*", "fenomen*", "burç*", "astroloji*",
+    "survivor*", "masterchef*", "dizi oyuncu*", "dizisi*", "yeni bölüm*", "fragman*", "aşk iddia*", "aşk yaşa*", "sevgilisi*",
+    "nişanlan*", "boşandı*", "kırmızı halı*", "bikini*", "estetik operasyon*", "defile*", "kim kimdir", "kaç yaşında",
+    "süper lig*", "şampiyonlar ligi*", "uefa*", "futbol*", "basketbol*", "voleybol*", "derbi*", "maç sonucu*", "maçı ne zaman",
+    "milli piyango*", "sayısal loto*", "çılgın sayısal*", "çekiliş sonuç*", "tarifi", "yemek tarif*", "rüyada*",
+    "görenler*", "şoke et*", "ağızları açık*", "sosyal medyada olay*", "sosyal medyayı salla*", "bakın ne*", "işte o an*",
+    "uygun fiyatıyla", "tezgahın gözdesi*", "gezi rehberi", "avrupa rehberi*"
+  ],
+  "engelli_adresler": ["/magazin", "/spor/", "/yasam/", "/saglik/", "/kultur", "/galeri", "/foto", "/video", "/podcast", "/seyahat", "/astroloji", "/tarif", "/travel", "/ntvpara-video"],
+  "saat_siniri": 36,
+  "baslik_basina_en_fazla": 60
+}
